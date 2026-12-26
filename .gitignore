@@ -1,0 +1,12 @@
+# Credenciales
+.env
+
+# Entornos y archivos temporales
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# Copias locales del notebook
+*_respaldo.ipynb
+*_colab.ipynb
